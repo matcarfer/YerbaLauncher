@@ -2,13 +2,13 @@
 
 <h1 align="center">YerbaLauncher</h1>
 
-<h2 align="center"><a href="https://github.com/matcarfer/YerbaLauncher/releases/download/v1.6.1/YerbaLauncher-1.6.1.apk">⬇ Descargar APK</a></h2>
+<h2 align="center"><a href="https://github.com/matcarfer/YerbaLauncher/releases/download/v1.6.1/YerbaLauncher-1.6.1.apk">⬇ Download APK</a></h2>
 
 <p align="center">
-  <b>Español</b> · <a href="README.en.md">English</a><br><br>
-Cambiá el launcher de tablets y celulares viejos por uno simple y súper liviano.<br>
-Sin internet, sin publicidad y sin nada en segundo plano.<br>
-<b>Compatible con Android 2.3 a 16.</b>
+  <b>English</b> · <a href="README.es.md">Español</a><br><br>
+Replace the launcher of old phones and tablets with a simple, super light one.<br>
+No internet, no ads and nothing in the background.<br>
+<b>Compatible with Android 2.3 to 16.</b>
 </p>
 
 <p align="center">
@@ -17,13 +17,13 @@ Sin internet, sin publicidad y sin nada en segundo plano.<br>
   <img src="docs/3-opciones.png" width="30%" alt="YerbaLauncher">
 </p>
 
-**Cómo se usa:** instalala, apretá Inicio y elegí **YerbaLauncher → Siempre**.
+**How to use:** install it, press Home and choose **YerbaLauncher → Always**.
 
 <p align="center">
   <a href="https://cafecito.app/matcarfer">☕ Cafecito</a> · <a href="https://ko-fi.com/matcarfer">☕ Ko-fi</a> · <a href="https://www.patreon.com/matcarfer">❤ Patreon</a><br>
-  <a href="https://github.com/matcarfer/biblioteca">📚 Biblioteca de software</a>
+  <a href="https://github.com/matcarfer/biblioteca">📚 Software library</a>
 </p>
 
 ---
 
-<sub>Gratis, de código cerrado. No redistribuir: compartí este link. Sin garantía. <a href="LICENSE">Licencia</a> · <a href="PRIVACY.es.md">Privacidad</a> · <a href="https://www.virustotal.com/gui/file/b5c0213464f7317e496326207b88c223f3d81706b8efc32bdb6a6085fed85389">VirusTotal</a></sub>
+<sub>Free, closed source. Do not redistribute: share this link. No warranty. <a href="LICENSE.en">License</a> · <a href="PRIVACY.md">Privacy</a> · <a href="https://www.virustotal.com/gui/file/b5c0213464f7317e496326207b88c223f3d81706b8efc32bdb6a6085fed85389">VirusTotal</a></sub>
